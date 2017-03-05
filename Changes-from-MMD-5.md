@@ -35,3 +35,18 @@ most circumstances.
 		</div>
 
 6. Table captions must come immediately *after* the table, not before it.
+
+7. Glossary entries and abbreviations have a new syntax, that is basically converging on that used by footnotes and citations. Abbreviations use the `[>foo]` syntax (shortening the full text down to the abbreviation), and glossary terms use `[?foo]` (providing an answer to the question "What is foo?").
+
+		[>HTML]
+		[?MultiMarkdown]
+
+		[>HTML]: HyperText Markup Language
+		[?MultiMarkdown]: A lightweight markup language...
+
+    Both allow inline variants in addition to reference versions.
+
+		[>(HTML) HyperText Markup Language]
+		[?(MultiMarkdown) A lightweight markup language...]
+
+8. For now, however, you have to manually mark each instance of glossary terms or abbreviations in the document with the above syntax (just like links and images.)  This allows the use of abbreviations without a large performance hit like the old version.  I am still planning on adding back support for automatically identifying uses of abbreviated terms in the source (and the same could be done for glossary terms as well).
