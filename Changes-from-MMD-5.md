@@ -50,3 +50,5 @@ most circumstances.
 		[?(MultiMarkdown) A lightweight markup language...]
 
 8. For now, however, you have to manually mark each instance of glossary terms or abbreviations in the document with the above syntax (just like links and images.)  This allows the use of abbreviations without a large performance hit like the old version.  I am still planning on adding back support for automatically identifying uses of abbreviated terms in the source (and the same could be done for glossary terms as well).
+
+10. LaTeX and ODF formats now use the native Table of Contents functionality rather than a simple list.
