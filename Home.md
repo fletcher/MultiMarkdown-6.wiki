@@ -1,4 +1,4 @@
-Welcome to MultiMarkdown 6.0.
+# Welcome to MultiMarkdown 6.0.
 
 Currently, MMD 6 is in alpha:
 
